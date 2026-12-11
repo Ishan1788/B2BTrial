@@ -1,5 +1,3 @@
-# SS Footwear – Digital Flagship
-
 A premium, editorial e-commerce web experience for **SS Footwear**, one of Nepal's leading footwear manufacturers.
 
 ![Status](https://img.shields.io/badge/status-active-success)
